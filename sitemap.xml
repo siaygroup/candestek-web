@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://candestek.com/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/og-cover.png</image:loc>
+      <image:title>Can Destek — Ücretsiz Afet ve Acil Durum Uygulaması</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/01-ana-sayfa-acil-merkez.png</image:loc>
+      <image:title>Can Destek Ana Sayfa Acil Merkez</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/02-afad-toplanma-alanlari-haritasi.png</image:loc>
+      <image:title>Can Destek AFAD Toplanma Alanları Haritası</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/03-nobetci-eczaneler-ve-hastaneler.png</image:loc>
+      <image:title>Can Destek 81 İl Nöbetçi Eczaneler ve Hastaneler</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/04-canli-deprem-radari.png</image:loc>
+      <image:title>Can Destek Canlı Deprem Radarı</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/05-interaktif-afet-harita-merkezi.png</image:loc>
+      <image:title>Can Destek İnteraktif Afet Harita Merkezi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/06-acil-kan-bagisi-agi.png</image:loc>
+      <image:title>Can Destek Acil Kan Bağışı Ağı</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://candestek.com/assets/img/screens/08-profil-ve-acil-saglik-karti.png</image:loc>
+      <image:title>Can Destek Profil ve Acil Sağlık Kartı (ICE)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://candestek.com/gizlilik-politikasi</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://candestek.com/kullanim-kosullari</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
